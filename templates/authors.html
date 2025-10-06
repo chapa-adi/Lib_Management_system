@@ -1,0 +1,13 @@
+<!-- authors.html -->
+<h2>Authors</h2>
+<ul class="list-group">
+  {% for a in authors %}
+    <li class="list-group-item">
+      <strong>{{ a.name }}</strong><br>
+      {{ a.bio or "No bio" }}<br>
+      <small>Born: {{ a.birthdate }}</small>
+    </li>
+  {% else %}
+    <li class="list-group-item text-muted">No authors found.</li>
+  {% endfor %}
+</ul>
