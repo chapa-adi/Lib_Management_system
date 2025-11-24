@@ -31,5 +31,5 @@ Disclaimer:
 
 This project is part of a personal learning journey, so it is not perfect.
 Feedback and suggestions for improvement are highly appreciated!
-If you notice any mistakes or areas that could be optimized, please ope
+If you notice any mistakes or areas that could be optimized, please reach out to me
 
